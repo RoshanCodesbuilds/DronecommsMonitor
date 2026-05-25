@@ -1,0 +1,59 @@
+{
+  "ping_interval_seconds": 1,
+
+  "drones": [
+
+    {
+      "drone_id": "DID-13",
+
+      "modules": [
+
+        {
+          "name": "Radio",
+          "ip": "192.168.65.14",
+          "priority": "critical"
+        },
+
+        {
+          "name": "Camera",
+          "ip": "192.168.14.2",
+          "priority": "normal"
+        },
+
+        {
+          "name": "Orin",
+          "ip": "192.168.14.1",
+          "priority": "critical"
+        }
+
+        
+      ]
+    },
+
+    {
+      "drone_id": "DID-14",
+
+      "modules": [
+
+        {
+          "name": "Radio",
+          "ip": "192.168.65.13",
+          "priority": "critical"
+        },
+
+        {
+          "name": "Camera",
+          "ip": "192.168.13.2",
+          "priority": "normal"
+        },
+
+        {
+          "name": "Orin",
+          "ip": "192.168.13.1",
+          "priority": "critical"
+        }
+      ]
+    }
+
+  ]
+}
